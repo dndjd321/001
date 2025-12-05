@@ -1,0 +1,11 @@
+D:\개인프로젝트\001_ReplaceWords\001_ReplaceWords\bin\Debug\001_ReplaceWords.exe.config
+D:\개인프로젝트\001_ReplaceWords\001_ReplaceWords\bin\Debug\001_ReplaceWords.exe
+D:\개인프로젝트\001_ReplaceWords\001_ReplaceWords\bin\Debug\001_ReplaceWords.pdb
+D:\개인프로젝트\001_ReplaceWords\001_ReplaceWords\obj\Debug\001_ReplaceWords.csproj.AssemblyReference.cache
+D:\개인프로젝트\001_ReplaceWords\001_ReplaceWords\obj\Debug\_001_ReplaceWords.Form1.resources
+D:\개인프로젝트\001_ReplaceWords\001_ReplaceWords\obj\Debug\_001_ReplaceWords.Properties.Resources.resources
+D:\개인프로젝트\001_ReplaceWords\001_ReplaceWords\obj\Debug\001_ReplaceWords.csproj.GenerateResource.cache
+D:\개인프로젝트\001_ReplaceWords\001_ReplaceWords\obj\Debug\001_ReplaceWords.csproj.CoreCompileInputs.cache
+D:\개인프로젝트\001_ReplaceWords\001_ReplaceWords\obj\Debug\001_ReplaceWords.exe
+D:\개인프로젝트\001_ReplaceWords\001_ReplaceWords\obj\Debug\001_ReplaceWords.pdb
+D:\개인프로젝트\001_ReplaceWords\001_ReplaceWords\obj\Debug\_001_ReplaceWords.Guide.resources
